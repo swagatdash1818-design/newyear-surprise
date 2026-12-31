@@ -699,3 +699,48 @@ button:hover{
     font-size: 18px;
     line-height: 1.8;
 }
+
+/* MOBILE TEXT SIZE IMPROVEMENT 📱 */
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 17px;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 1.7;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    button {
+        font-size: 17px;
+        padding: 13px 20px;
+    }
+
+    #letter-text {
+        font-size: 17px;
+        line-height: 1.9;
+    }
+
+    #wish-message {
+        font-size: 19px;
+    }
+
+    .closing-section p {
+        font-size: 18px;
+    }
+
+}
